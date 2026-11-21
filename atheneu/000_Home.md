@@ -1,7 +1,7 @@
 ---
 tags:
   - home
-atualizado: 2026-11-11
+atualizado: 2026-11-20
 ---
 
 # Atheneu — Base Pessoal de Conhecimento
@@ -17,7 +17,7 @@ Biblioteca viva de crescimento incremental combinando **Zettelkasten**, **Sub-MO
 | [[MOC_Politica]] | Psicologia da persuasão, autonomia institucional, segurança pública, Congresso Nacional e política estadual do RN. |
 | [[MOC_Economia]] | Macroeconomia estruturalista/keynesiana, regras fiscais, previdência, Petrobras, regulação bancária e orçamento público. |
 | **[[MOC_Combate_Austeridade_Fiscal]]** | *(Sub-MOC Transversal)* Mecanismos econômicos, serviço da dívida (Selic/LFTs), métrica material do SUS, fontes e roteiros de diálogo. |
-| **[[MOC_Blindagem_Teorica_Economia.canvas]]** | *(Mapa Visual de Blindagem)* Matriz de estresse em 2 rodadas confrontando argumentos liberais (John Cochrane / BBC) com as notas de Economia (`Forte` / `Parcial` / `Lacuna` / `Vulnerável`). |
+| **[[MOC_Blindagem_Teorica_Economia]]** | *(Sub-MOC de Blindagem Teórica)* Matriz de estresse em 2 rodadas confrontando argumentos liberais (John Cochrane / BBC) com as notas de Economia (`Forte` / `Parcial` / `Lacuna` / `Vulnerável`). |
 | [[MOC_Eleicoes_2026]] | *(Esforço Tático `05_Esforcos/`)* Estratégia de campanha, gabarito legislativo e repertórios retóricos de diálogo cotidiano. |
 | [[MOC_Carreira_e_Tecnologia]] | Arquitetura serverless no Google Cloud Run, segurança OAuth 2.0/Secret Manager e fluxos avançados com Gemini Pro e Workspace. |
 | [[MOC_Biologia_e_Saude]] | Neurociência do sono (modelo de Borbély) e engenharia de rotina circadiana para alta performance cognitiva. |

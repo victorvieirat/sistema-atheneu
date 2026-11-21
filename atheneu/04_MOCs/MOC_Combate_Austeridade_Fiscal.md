@@ -3,7 +3,7 @@ tags:
   - moc
   - austeridade
   - juros
-atualizado: 2026-11-11
+atualizado: 2026-11-20
 ---
 
 # Sub-MOC — Combate à Austeridade Fiscal no Brasil
@@ -42,6 +42,7 @@ Mapa transversal que reúne em um único ponto todas as notas teóricas, dados e
 
 - [[Fonte_Artigo_Andre_Lara_Resende_Eu_Acuso_Juros_2026]]
 - [[Fonte_BBC_John_Cochrane_Entrevista_Lara_Resende_2026]]
+- [[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]]
 - [[Fonte_DIEESE_Sintese_Tesouraco_200_Bilhoes]]
 - [[Fonte_Video_David_Deccache_Impacto_Material_Austeridade_SUS]]
 - [[Fonte_Estudo_Grande_Recessao_Brasileira_USP]]
@@ -52,7 +53,7 @@ Mapa transversal que reúne em um único ponto todas as notas teóricas, dados e
 
 ## 6. Teste de Estresse Teórico e Blindagem Argumentativa
 
-- [[MOC_Blindagem_Teorica_Economia.canvas]] — Mapa visual interativo (JSON Canvas 1.0) em 2 rodadas de embate (*Ataque → Resposta atual do cofre → Tréplica liberal steelman → Veredito e requisito de blindagem*) cobrindo 11 ramificações nos eixos de Gasto Social, Salário Mínimo, Investimento Público e Meta-Argumentos Monetários/Fiscais.
+- [[MOC_Blindagem_Teorica_Economia]] — Matriz estruturada em 2 rodadas de embate (*Ataque → Resposta atual do cofre → Tréplica liberal steelman → Veredito e requisito de blindagem*) cobrindo 11 ramificações nos eixos de Gasto Social, Salário Mínimo, Investimento Público e Meta-Argumentos Monetários/Fiscais.
 - [[Fonte_BBC_John_Cochrane_Entrevista_Lara_Resende_2026]] — Fichamento completo da entrevista de John Cochrane (Hoover Institution / Stanford) à BBC News Brasil que serve de sparring ortodoxo para a matriz de blindagem.
 
 ---

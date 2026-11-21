@@ -77,7 +77,7 @@ atualizado: 2026-11-11
 ---
 
 ### Artefatos e Notas do Jardim Relacionados
-- **Mapa Visual de Blindagem Teórica**: [[MOC_Blindagem_Teorica_Economia.canvas]]
+- **Sub-MOC de Blindagem Teórica**: [[MOC_Blindagem_Teorica_Economia]]
 - **Notas do Cofre Confrontadas**:
   - [[Servico_da_Divida_Selic_e_Restricao_Externa_Desindustrializacao]]
   - [[Macroeconomia_Estruturalista_e_Multiplicador_Fiscal]]
