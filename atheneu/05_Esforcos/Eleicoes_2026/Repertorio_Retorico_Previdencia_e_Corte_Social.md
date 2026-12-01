@@ -13,11 +13,14 @@ fontes:
   - "[[Fonte_DIEESE_Sintese_Tesouraco_200_Bilhoes]]"
   - "[[Fonte_Manual_da_Virada_e_Analise_Filipe_Boni]]"
   - "[[Fonte_Video_David_Deccache_Impacto_Material_Austeridade_SUS]]"
+  - "[[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]]"
   - "https://www.dieese.org.br/notatecnica/2025/notaTec283salarioMinimo/3.html"
   - "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  - "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2026/novembro/nota-publica-do-conselho-nacional-de-saude"
+  - "https://www.change.org/p/carta-aberta-%C3%A0-sociedade-brasileira-por-uma-pol%C3%ADtica-fiscal-que-garanta-direitos?source_location=psf_petitions"
   - "https://www.tse.jus.br"
 status: em-estudo
-atualizado: 2026-11-02
+atualizado: 2026-11-20
 ---
 
 # Repertório Retórico: Previdência, Salário Mínimo e Corte Social
@@ -88,7 +91,7 @@ Toda objeção fiscal ou previdenciária no cotidiano (família, trabalho ou Wha
 
 ### Objeção 9: "Mas o Lula também cortou gastos e colocou uma trava de 2,5% no Arcabouço Fiscal!"
 - **Acolhimento e Honestidade Radical**: *"Você tem toda razão nessa crítica. Nós também apontamos que o limite de 2,5% do Arcabouço Fiscal ([[Arcabouco_Fiscal_Teto_de_Gastos_e_Ajuste_Recessivo]]) imposto pela área econômica amarra a velocidade dos investimentos públicos, e a situação está longe de ser perfeita."*
-- **Fato Material**: *"Mas veja a diferença concreta de direção: mesmo sob essa regra, o governo Lula preservou e ampliou os pisos constitucionais da Saúde e da Educação, garantiu por lei o ganho real do salário mínimo, reduziu o desemprego para 5,4% (menor taxa histórica da série) e aprovou a isenção total de Imposto de Renda para quem ganha até R$ 5 mil. Já o projeto de Flávio Bolsonaro é destruir os pisos de Saúde e Educação e voltar ao congelamento salarial."*
+- **Fato Material**: *"Mas veja a diferença concreta de direção: mesmo sob essa regra, o governo Lula preservou e ampliou os pisos constitucionais da Saúde e da Educação, garantiu por lei o ganho real do salário mínimo, reduziu o desemprego para 5,4% (menor taxa histórica da série) e aprovou a isenção total de Imposto de Renda para quem ganha até R$ 5 mil. E quando surgem pressões internas ou no Congresso para mexer na base do piso do SUS — como no PLP 299/2026, que o Conselho Nacional de Saúde denunciou por ameaçar retirar R$ 10 bilhões da saúde em 2027 —, o controle social e os movimentos populares têm canal aberto para barrar o retrocesso. Já o projeto de Flávio Bolsonaro é destruir os pisos de Saúde e Educação por PEC e voltar ao congelamento salarial."*
 - **Fechamento**: *"A resposta para os limites do governo atual é manter a pressão popular para avançar mais, e não entregar o país para quem quer passar a tesoura nos direitos que conquistamos."*
 
 ### Objeção 10: "O aumento do salário mínimo quase não fez diferença nenhuma no meu bolso."

@@ -45,4 +45,4 @@ Mapa operacional do esforço **`05_Esforcos/Eleicoes_2026/`** que articula a met
 - [[Fonte_FGV_Revista_Brasileira_Transportes_2023]]
 - [[Fonte_Artigo_Contencao_Precos_Combustiveis_BJPE]]
 - [[Fonte_Anuario_Seguranca_Publica_2026]]
-- [[Fonte_Relatorio_Execucao_Orcamentaria_RN_2026]]
+

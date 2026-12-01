@@ -14,8 +14,11 @@ tags:
 fontes:
   - "[[Fonte_Video_David_Deccache_Impacto_Material_Austeridade_SUS]]"
   - "[[Fonte_DIEESE_Sintese_Tesouraco_200_Bilhoes]]"
+  - "[[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]]"
+  - "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2026/novembro/nota-publica-do-conselho-nacional-de-saude"
+  - "https://direitosp.fgv.br/projetos-de-pesquisa/qualidade-gastos-tributarios-no-brasil-simples-nacional"
 status: em-estudo
-atualizado: 2026-11-02
+atualizado: 2026-11-20
 ---
 
 # Métrica Material da Austeridade, Serviços Públicos e Acumulação Privada
@@ -37,6 +40,7 @@ O debate econômico ortodoxo costuma tratar reduções de gastos em dezenas de b
   - Quantos dias ou meses serão adicionados ao **tempo médio de espera nas filas de atendimento**;
   - A estimativa de **mortalidade evitável** decorrente da restrição de tratamentos oncológicos e hemodiálises.
 - **Responsabilização Política Direta**: Tratar cortes de custeio social apenas como "números numa planilha" mascara o fato de que a restrição orçamentária no sistema público produz letalidade material sobre a população trabalhadora desprovida de planos privados.
+- **Materialização Concreta na Disputa do Piso do SUS (Nota Pública do CNS contra o PLP 299/2026)**: Em novembro de 2026, o **Conselho Nacional de Saúde (CNS)** emitiu [Nota Pública oficial](https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2026/novembro/nota-publica-do-conselho-nacional-de-saude) repudiando o **PLP nº 299/2026**, que altera o cálculo do piso federal da saúde (15% da Receita Corrente Líquida) ao excluir da base as receitas extraordinárias de petróleo e gás até 2030 — manobra contábil que retira cerca de **R$ 10 bilhões do financiamento obrigatório do SUS já no orçamento de 2027**, enquanto gastos financeiros e renúncias tributárias sem retorno social comprovado (ver estudo da FGV Direito SP em [[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]]) permanecem preservados.
 
 ## 2. Austeridade Seletiva: Resgate Especulativo vs. Asfixia Social
 

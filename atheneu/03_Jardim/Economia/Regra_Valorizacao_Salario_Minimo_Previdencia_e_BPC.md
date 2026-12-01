@@ -12,13 +12,15 @@ tags:
   - austeridade
 fontes:
   - "[[Fonte_DIEESE_Sintese_Tesouraco_200_Bilhoes]]"
+  - "[[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]]"
   - "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   - "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14663.htm"
   - "https://www.dieese.org.br/notatecnica/2025/notaTec283salarioMinimo/3.html"
+  - "https://www.change.org/p/carta-aberta-%C3%A0-sociedade-brasileira-por-uma-pol%C3%ADtica-fiscal-que-garanta-direitos?source_location=psf_petitions"
   - "https://www.gov.br/inss"
   - "https://www.tse.jus.br"
 status: em-estudo
-atualizado: 2026-11-02
+atualizado: 2026-11-20
 ---
 
 # Regra de Valorização do Salário Mínimo, Previdência e BPC
@@ -37,7 +39,7 @@ A vinculação constitucional entre o **Salário Mínimo nacional**, o piso do *
 - **Fórmula Permanente de Valorização Real (`Lei nº 14.663/2023`)**: Reinstituída a partir de 2023 (após recomposição extraordinária do piso para `R$ 1.320,00` em maio de 2023), determina que o reajuste anual em 1º de janeiro combine dois componentes:
   1. **Preservação do Poder Aquisitivo**: Variação integral do **INPC** (IBGE) acumulada nos 12 meses encerrados em novembro do ano anterior.
   2. **Ganho Real de Produtividade**: Taxa de crescimento real do **PIB** apurada pelo IBGE referente a **dois anos antes (`t-2`)** — caso o PIB `t-2` seja nulo ou negativo, aplica-se exclusivamente o INPC, blindando o piso contra perdas reais.
-- **Trajetória Histórica e Tensão com Travas Fiscais**: Conforme documenta a **Nota Técnica DIEESE nº 283/2025**, a suspensão dessa regra nos governos Temer e Jair Bolsonaro (2017–2022) resultou em **ganho real acumulado zero**, permitindo corrosão contínua do poder de compra intranual. Embora a Lei 14.663/2023 tenha restaurado ganhos reais permanentes, sua execução convive com pressões restritivas impostas pelos limites de expansão real (`0,6%` a `2,5%`) do [[Arcabouco_Fiscal_Teto_de_Gastos_e_Ajuste_Recessivo]].
+- **Trajetória Histórica e Tensão com Travas Fiscais**: Conforme documenta a **Nota Técnica DIEESE nº 283/2025**, a suspensão dessa regra nos governos Temer e Jair Bolsonaro (2017–2022) resultou em **ganho real acumulado zero**, permitindo corrosão contínua do poder de compra intranual. Embora a Lei 14.663/2023 tenha restaurado ganhos reais permanentes, sua execução convive com pressões restritivas impostas pelos limites de expansão real (`0,6%` a `2,5%`) do [[Arcabouco_Fiscal_Teto_de_Gastos_e_Ajuste_Recessivo]] e com ofensivas do mercado financeiro pela desindexação de benefícios — contestadas publicamente por entidades sindicais, acadêmicas e movimentos sociais na [Carta Aberta à Sociedade Brasileira por uma Política Fiscal que Garanta Direitos](https://www.change.org/p/carta-aberta-%C3%A0-sociedade-brasileira-por-uma-pol%C3%ADtica-fiscal-que-garanta-direitos?source_location=psf_petitions).
 
 ### Efeito Farol e Multiplicador Econômico nos Pequenos Municípios
 

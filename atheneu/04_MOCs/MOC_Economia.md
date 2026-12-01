@@ -1,7 +1,7 @@
 ---
 tags:
   - moc
-atualizado: 2026-11-08
+atualizado: 2026-11-20
 ---
 
 # MOC — Economia
@@ -36,6 +36,8 @@ Portal de navegação para teoria macroeconômica, política fiscal e monetária
 
 ## Fontes Primárias Relacionadas (`02_Fontes/`)
 - [[Fonte_Artigo_Andre_Lara_Resende_Eu_Acuso_Juros_2026]]
+- [[Fonte_BBC_John_Cochrane_Entrevista_Lara_Resende_2026]]
+- [[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]]
 - [[Fonte_Estudo_Grande_Recessao_Brasileira_USP]]
 - [[Fonte_DIEESE_Sintese_Tesouraco_200_Bilhoes]]
 - [[Fonte_Carta_ao_Presidente_Lula_Jones_Manoel_2026]]

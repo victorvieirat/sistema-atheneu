@@ -13,11 +13,15 @@ fontes:
   - "[[Fonte_DIEESE_Sintese_Tesouraco_200_Bilhoes]]"
   - "[[Fonte_Estudo_Grande_Recessao_Brasileira_USP]]"
   - "[[Fonte_Video_David_Deccache_Impacto_Material_Austeridade_SUS]]"
+  - "[[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]]"
   - "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm"
   - "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
   - "https://www.tesourotransparente.gov.br"
+  - "https://direitosp.fgv.br/projetos-de-pesquisa/qualidade-gastos-tributarios-no-brasil-simples-nacional"
+  - "https://www.change.org/p/carta-aberta-%C3%A0-sociedade-brasileira-por-uma-pol%C3%ADtica-fiscal-que-garanta-direitos?source_location=psf_petitions"
+  - "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2026/novembro/nota-publica-do-conselho-nacional-de-saude"
 status: em-estudo
-atualizado: 2026-11-02
+atualizado: 2026-11-20
 ---
 
 # Arcabouço Fiscal, Teto de Gastos e Ajuste Recessivo
@@ -43,6 +47,8 @@ A arquitetura das **regras fiscais** define o espaço institucional do Estado br
 
 - **Superação da Asfixia Absoluta da EC 95**: Após a aprovação da **PEC da Transição (EC 126/2022, R$ 145 bilhões)** para garantir o Bolsa Família de `R$ 600`, a Farmácia Popular e a recomposição ministerial na LOA 2023, a **Lei Complementar nº 200/2023** restaurou um piso anticíclico mínimo (`0,6%` de crescimento real mesmo em baixa arrecadação) e reabilitou os mínimos constitucionais de Saúde e Educação.
 - **Crítica Estruturalista à Trava de 2,5%**: Sob a lente de [[Macroeconomia_Estruturalista_e_Multiplicador_Fiscal]], o limite máximo de expansão real de **2,5% ao ano** combinado à perseguição de metas rígidas de déficit primário zero impõe restrições severas à velocidade de expansão do investimento público. Como despesas previdenciárias e pisos constitucionais acompanham o crescimento da receita e do salário mínimo, o teto global de `2,5%` gera compressão recorrente sobre despesas discricionárias e investimentos estruturantes — tensionamento sintetizado à esquerda na proposta de revogação do NAF e transição para planejamento plurianual por metas sociais e industriais (`22%` do PIB) em [[Programa_Treze_Compromissos_Reformas_Estruturais_2027_2031]]. Além disso, conforme aponta [[Metrica_Material_da_Austeridade_e_Servicos_Publicos]], a regra fiscal convive com a contradição da austeridade seletiva: enquanto se pressionam pisos de saúde e educação, dezenas de bilhões de reais (como os **R$ 30 bilhões** gastos pelo Tesouro para recomprar títulos públicos desvalorizados no mercado secundário) são liberados para proteger carteiras financeiras privadas de oscilações adversas.
+- **Manobras de Redução da Base do Piso da Saúde (PLP 299/2026) e Resistência Social**: A pressão para comprimir despesas sociais obrigatórias dentro do teto manifestou-se em novembro de 2026 no **PLP nº 299/2026**, que propõe excluir receitas extraordinárias da exploração de petróleo e gás da base de cálculo da Receita Corrente Líquida (RCL) até 2030, subtraindo cerca de **R$ 10 bilhões do piso constitucional do SUS já em 2027**. A medida foi repudiada em [Nota Pública do Conselho Nacional de Saúde (CNS)](https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2026/novembro/nota-publica-do-conselho-nacional-de-saude) por violação material ao Art. 198 da CF/88 e contestada pela [Carta Aberta à Sociedade Brasileira por uma Política Fiscal que Garanta Direitos](https://www.change.org/p/carta-aberta-%C3%A0-sociedade-brasileira-por-uma-pol%C3%ADtica-fiscal-que-garanta-direitos?source_location=psf_petitions), que reivindica a preservação integral dos pisos de Saúde e Educação e da vinculação do salário mínimo.
+- **Assimetria frente aos Gastos Tributários Ineficientes (FGV Direito SP / IBRE-FGV)**: O foco unilateral do ajuste fiscal sobre despesas sociais contrasta com a preservação de um volume elevado de **gastos tributários** (renúncias de receita que alcançam `~4,5%` a `5%` do PIB). Conforme demonstra o estudo *Qualidade dos Gastos Tributários no Brasil: o Simples Nacional* (**FGV Direito SP / GPAT e IBRE-FGV**, coordenado por Leonel Cesarino Pessôa e Samuel Pessôa, ver [[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]]), grande parte das desonerações brasileiras opera sem comprovação de retorno proporcional em empregos qualificados ou inovação e introduz distorções alocativas (*efeito anão* por limites artificiais de faturamento), evidenciando que a revisão de subsídios e privilégios tributários deve preceder qualquer compressão de direitos constitucionais.
 
 ### Anatomia Técnica do "Tesouraço" de R$ 200 Bilhões (Síntese Especial DIEESE nº 25)
 

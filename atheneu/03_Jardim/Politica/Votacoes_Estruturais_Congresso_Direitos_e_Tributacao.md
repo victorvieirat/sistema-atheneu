@@ -11,23 +11,23 @@ tags:
   - previdencia
   - trabalho
 fontes:
-  - "https://www.camara.leg.br"
-  - "https://www25.senado.leg.br"
-  - "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm"
-  - "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm"
-  - "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
-  - "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
-  - "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+  - https://www.camara.leg.br
+  - https://www25.senado.leg.br
+  - https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm
+  - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm
+  - https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm
+  - https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+  - https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm
 status: em-estudo
-atualizado: 2026-11-02
+atualizado: 2026-11-30
 ---
 
 # Votações Estruturais no Congresso: Direitos, Regra Fiscal e Tributação
 
-## Resumo Feynman (Minhas Palavras)
+## Resumo
 
 > [!note] Síntese Pessoal (Preencher após estudo ativo)
-> *Explique aqui com suas próprias palavras a ideia central desta nota, sem jargões, e registre dúvidas ou contra-argumentos para testar depois.*
+> Nela podemos ver os saldos por partido de diversas votações no país na última década, porém a votação si é só um elemento final de algo maior que é a política. É importante analisar outros elementos além da votação de uma PEC
 
 O registro nominal das deliberações constitucionais e infraconstitucionais do [Congresso Nacional](https://www.camara.leg.br) ([Câmara dos Deputados](https://www.camara.leg.br) e [Senado Federal](https://www25.senado.leg.br)) entre 2016 e 2025 constitui o **gabarito empírico definitivo** para aferir o alinhamento material de partidos e parlamentares frente aos direitos do trabalho, ao financiamento de serviços públicos, à progressividade tributária e à responsabilização judicial de agentes políticos.
 
@@ -61,8 +61,6 @@ O registro nominal das deliberações constitucionais e infraconstitucionais do 
 - **PEC da Blindagem Parlamentar (PEC 3/2021)**: Desenhada para ampliar a imunidade formal de congressistas contra medidas cautelares, buscas policiais e prisões determinadas pelo Poder Judiciário, recebeu **83 votos favoráveis da bancada do PL** — expondo a contradição direta entre o discurso moralista anticorrupção da extrema-direita e sua prática legislativa de autoproteção corporativa frente à Polícia Federal e ao STF ([[Autonomia_Policia_Federal_e_Mecanismos_Anticorrupcao]]). A Federação PT-PCdoB-PV votou contra a proposta na Câmara.
 - **PEC 164/2012 (Ataque ao Aborto Legal)**: Pautada pela ala fundamentalista na Comissão de Constituição e Justiça (CCJ) da Câmara para inscrever a inviolabilidade absoluta desde a concepção no texto constitucional, ameaça criminalizar vítimas de violência sexual (incluindo crianças e adolescentes) e gestantes em risco de morte, enfrentando oposição cerrada das bancadas progressistas em defesa das garantias legais vigentes desde 1940.
 
-> [!tip] Critério Prático de Verificação Eleitoral
-> Discursos genéricos de campanha em defesa do trabalhador ou contra privilégios dissolvem-se diante do painel eletrônico da Câmara e do Senado: o eleitor encontra coerência material ao cruzar promessas retóricas com os votos nominais na Reforma da Previdência (EC 103), na alíquota zero da Cesta Básica (EC 132) e na PEC da Blindagem (PEC 3/2021).
 
 ## Conexões Transversais
 

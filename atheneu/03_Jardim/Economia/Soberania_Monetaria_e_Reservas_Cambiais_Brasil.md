@@ -13,10 +13,11 @@ fontes:
   - "[[Fonte_DIEESE_Sintese_Tesouraco_200_Bilhoes]]"
   - "[[Fonte_Estudo_Grande_Recessao_Brasileira_USP]]"
   - "[[Fonte_Artigo_Andre_Lara_Resende_Eu_Acuso_Juros_2026]]"
+  - "[[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]]"
   - "https://www.bcb.gov.br/estatisticas/reservasinternacionais"
   - "https://www.tesourotransparente.gov.br/temas/divida-publica-federal"
 status: em-estudo
-atualizado: 2026-11-06
+atualizado: 2026-11-20
 ---
 
 # Soberania Monetária e Reservas Cambiais no Brasil

@@ -1,3 +1,22 @@
+---
+mocs:
+  - "[[MOC_Economia]]"
+  - "[[MOC_Combate_Austeridade_Fiscal]]"
+tags:
+  - diario
+  - austeridade
+  - juros
+  - divida-publica
+  - orcamento-publico
+status: dominada
+atualizado: 2026-11-20
+---
+
+> [!note] Consolidado no Jardim e Fontes (2026-11-20)
+> - **Gastos Tributários (FGV Direito SP)**: Integrado em [[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]], [[Arcabouco_Fiscal_Teto_de_Gastos_e_Ajuste_Recessivo]] e [[Metrica_Material_da_Austeridade_e_Servicos_Publicos]].
+> - **Mitos da Austeridade (Transforma Economia / Unicamp & Levy Institute)**: Fichado em [[Fonte_Transforma_Economia_Austeridade_Escolha_Mitos_2026]] e conectado a [[Soberania_Monetaria_e_Reservas_Cambiais_Brasil]].
+> - **Tabela Comparativa Brasil (BCB) vs. Índia (RBI / SLR 18%)**: Integrada em [[Servico_da_Divida_Selic_e_Restricao_Externa_Desindustrializacao]].
+
 Salvar link # Qualidade dos Gastos Tributários no Brasil: o Simples Nacional
 https://direitosp.fgv.br/projetos-de-pesquisa/qualidade-gastos-tributarios-no-brasil-simples-nacional
 

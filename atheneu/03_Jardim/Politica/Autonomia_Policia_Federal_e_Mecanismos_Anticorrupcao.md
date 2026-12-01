@@ -19,12 +19,12 @@ atualizado: 2026-11-02
 
 # Autonomia da Polícia Federal e Mecanismos Anticorrupção
 
-## Resumo Feynman (Minhas Palavras)
+
 
 > [!note] Síntese Pessoal (Preencher após estudo ativo)
 > *Explique aqui com suas próprias palavras a ideia central desta nota, sem jargões, e registre dúvidas ou contra-argumentos para testar depois.*
 
-A integridade institucional no combate à corrupção distingue-se pela diferença estrutural entre **ausência artificial de escândalos via captura política** — operada por sigilos administrativos de 100 anos, exoneração punitiva de delegados e trocas seriais de comando — e **autonomia investigativa efetiva**, sustentada pela independência operacional da Polícia Federal (PF), auditoria da Controladoria-Geral da União (CGU), rastreamento financeiro do COAF, abertura do Portal da Transparência e estabilidade institucional perante o Ministério Público e o Judiciário.
+
 
 ## Estabilidade de Comando vs. Aparelhamento Político (2003–2022)
 
@@ -55,8 +55,6 @@ A diferença prática entre funcionamento republicano das instituições e inter
 - **Progressão Técnica por Foro Privilegiado (Maio de 2026)**: Iniciado na *Divisão de Repressão a Crimes Previdenciários* da PF, o inquérito relativo ao INSS que mencionava o filho do presidente ("Lulinha") expandiu-se ao alcançar parlamentares detentores de foro por prerrogativa de função (como senadores) sob jurisdição do STF. Não houve exoneração do Diretor-Geral da PF nem engavetamento administrativo: os autos foram transferidos institucionalmente para a **Coordenação de Repressão à Corrupção** (unidade especializada em inquéritos especiais perante o STF), mantendo praticamente toda a equipe técnica original na condução das diligências *(fontes: SBT News e InfoMoney, maio de 2026)*.
 - **Garantia Pública de Não-Interferência (Agosto de 2026)**: Em 14 de agosto de 2026, o presidente Lula reiterou publicamente a vedação a qualquer interferência hierárquica sobre a Polícia Federal: *"Se tiver filho meu metido nisso, ele será investigado... Se é inocente, vá à luta; se é culpado, contrate advogado. Eu não ameaço mandar ministro embora, não ameaço punir delegado"*, acrescentando: *"Ele jura que não tem nada. Eu acredito nele. Mas já disse: ninguém vai pedir fechamento de processo do meu filho"* ([G1 Política, 14/08/2026](https://g1.globo.com/politica/noticia/2026/08/14/lula-diz-confiar-em-lulinha-mas-afirma-que-nao-pedira-encerramento-de-investigacao.ghtml); *CNN Brasil e Congresso em Foco, agosto de 2026*).
 
-> [!warning] Critério Institucional de Avaliação Anticorrupção
-> Governos republicanos não se medem pela promessa retórica de inexistência de delitos, mas pela garantia de que a Polícia Federal, a CGU e o COAF possam investigar aliados, ministros, banqueiros e familiares do próprio chefe do Executivo sem retaliação funcional.
 
 ## Conexões Transversais
 

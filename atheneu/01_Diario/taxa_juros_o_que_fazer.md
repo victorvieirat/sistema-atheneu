@@ -8,9 +8,12 @@ tags:
   - selic
   - divida-publica
   - austeridade
-status: em-estudo
-atualizado: 2026-11-06
+status: dominada
+atualizado: 2026-11-20
 ---
+
+> [!note] Consolidado no Jardim
+> Conteúdo integrado em [[Servico_da_Divida_Selic_e_Restricao_Externa_Desindustrializacao]] e [[Soberania_Monetaria_e_Reservas_Cambiais_Brasil]].
 
 POssiveis soluções
 
